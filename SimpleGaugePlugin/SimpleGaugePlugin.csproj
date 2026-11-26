@@ -1,6 +1,6 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <OutputType>Library</OutputType>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <UseWindowsForms>true</UseWindowsForms>
@@ -19,9 +19,8 @@
     <PackageReference Include="Autofac" Version="4.9.1" />
     <PackageReference Include="CircularGauge" Version="1.0.0" />
     <PackageReference Include="MAT.OCS.Core" Version="*" />
-    <PackageReference Include="System.ComponentModel.Composition" Version="7.0.0" />
+    <PackageReference Include="System.ComponentModel.Composition" Version="10.0.15" />
     <PackageReference Include="System.Reactive" Version="4.4.1" />
-    <PackageReference Include="System.Runtime.CompilerServices.Unsafe" Version="6.0.0" />
   </ItemGroup>
   <Target Name="PostBuild" AfterTargets="PostBuildEvent">
     <Exec Command="call &quot;$(SolutionDir)scripts\deploy.bat&quot; &quot;$(TargetDir)$(TargetFileName)&quot;&#xD;&#xA;call &quot;$(SolutionDir)scripts\deploy.bat&quot; &quot;$(TargetDir)CircularGauge.dll&quot;" />
