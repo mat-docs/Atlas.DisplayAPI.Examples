@@ -29,7 +29,7 @@ jobs:
       - name: Check latest available package
         shell: pwsh
         run: |
-          nuget sources Add -Name "McLaren Applied GitHub Packages" -Source https://nuget.pkg.github.com/mat-docs/index.json -UserName $env:PackagesUserName -Password $env:PackagesPatToken
+          nuget sources Add -Name "Motion Applied GitHub Packages" -Source https://nuget.pkg.github.com/mat-docs/index.json -UserName $env:PackagesUserName -Password $env:PackagesPatToken
           $Uri = "https://api.github.com/orgs/mat-docs/packages/nuget/Atlas.DisplayAPI/versions"
           $Headers = @{Authorization = "Basic " + [Convert]::ToBase64String([Text.Encoding]::ASCII.GetBytes("$env:PackagesUserName:$env:PackagesPatToken")) }
           $Method = "GET"
@@ -44,7 +44,7 @@ jobs:
       - name: Restore nuget feeds
         shell: pwsh
         run: |
-          nuget sources Add -Name "McLaren Applied GitHub Packages" -Source https://nuget.pkg.github.com/mat-docs/index.json -UserName $env:PackagesUserName -Password $env:PackagesPatToken
+          nuget sources Add -Name "Motion Applied GitHub Packages" -Source https://nuget.pkg.github.com/mat-docs/index.json -UserName $env:PackagesUserName -Password $env:PackagesPatToken
           nuget restore $env:Solution_Name
 
       - name: Add msbuild to PATH
