@@ -10,8 +10,8 @@ ATLAS Display API is available as a Nuget package to registered users from the *
 
 See the [API Documentation](https://mat-docs.github.io/)
 
-## .NET 10 support from version 11.X.X.X 
-Version 11.X.X.X of `Atlas.DisplayAPI` will be the first release to officially support .NET 10. While plugins built for .NET 8 are expected to remain compatible with ATLAS, we recommend upgrading to .NET 10 to benefit from performance improvements, support, and enhanced features.
+## .NET 10 support from version 11.6.1.100-W50 
+Version 11.6.1.100-W50 of `Atlas.DisplayAPI` will be the first release to officially support .NET 10. While plugins built for .NET 8 are expected to remain compatible with ATLAS, we recommend upgrading to .NET 10 to benefit from performance improvements, support, and enhanced features.
 
 ## .NET 8 support from version 11.4.4.349-W47 
 Version 11.4.4.349-W47 of `Atlas.DisplayAPI` will be the first release to officially support .NET 8. While plugins built for .NET 6 are expected to remain compatible with ATLAS, we recommend upgrading to .NET 8 to benefit from performance improvements, support, and enhanced features.
